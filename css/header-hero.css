@@ -104,6 +104,13 @@
 
 .hero .carrossel img.ativa { opacity: 1; }
 
+/* Foco de cada foto (são 3:2; o hero corta mais no mobile).
+   Slide 1: painel da TV + estante iluminada, que fica à esquerda —
+   o 30% horizontal mantém a estante visível no mobile. */
+.hero .carrossel__slide--1 { object-position: 30% 40%; }
+.hero .carrossel__slide--2 { object-position: center; }
+.hero .carrossel__slide--3 { object-position: center; }
+
 /* Véu escuro: garante contraste do texto sobre qualquer foto */
 .hero::after {
   content: "";

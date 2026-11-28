@@ -26,25 +26,27 @@
 /* ---------- Card ---------- */
 .card {
   background-color: var(--creme-escuro);
-  border-radius: 12px;
+  border-radius: var(--raio);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 4px 20px rgba(44,31,14,.05);
-  transition: box-shadow .22s ease, transform .22s ease;
+  box-shadow: 0 4px 20px rgba(44,31,14,.06);
+  transition: box-shadow .3s ease, transform .3s ease;
 }
 
 .card:hover {
-  box-shadow: 0 8px 28px rgba(44,31,14,.12);
+  box-shadow: 0 14px 34px rgba(44,31,14,.14);
   transform: translateY(-4px);
 }
 
+/* Quadro da foto em retrato (4:5): as fotos reais são 3:4,
+   então quase nada é cortado e o móvel aparece inteiro */
 .card__img-wrap {
   position: relative;
   width: 100%;
-  height: 210px;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
-  background-color: #EDE5D8;
+  background-color: var(--borda);
   flex-shrink: 0;
 }
 
@@ -55,10 +57,20 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform .35s ease;
+  object-position: var(--foco, center);
+  transition: transform .6s ease;
 }
 
-.card:hover .card__img-wrap img { transform: scale(1.05); }
+.card:hover .card__img-wrap img { transform: scale(1.04); }
+
+/* Foco de cada foto: quase não faz diferença no 4:5, mas
+   decide o que aparece no quadro quadrado do mobile */
+#colecao-sala       { --foco: center 30%; }
+#colecao-quarto     { --foco: center 60%; }
+#colecao-cozinha    { --foco: center 40%; }
+#colecao-banheiro   { --foco: center 40%; }
+#colecao-lavanderia { --foco: center 40%; }
+#colecao-projetos   { --foco: center 50%; }
 
 .card__body {
   padding: 24px;
@@ -154,6 +166,8 @@
 @media (max-width: 560px) {
   .colecoes { padding: 56px 0 64px; }
   .colecoes__grid { grid-template-columns: 1fr; gap: 20px; }
+  /* Uma coluna: quadro quadrado para a lista não ficar longa demais */
+  .card__img-wrap { aspect-ratio: 1 / 1; }
   .btn-instagram { width: 100%; justify-content: center; }
 }
 

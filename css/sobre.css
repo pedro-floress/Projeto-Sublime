@@ -24,10 +24,17 @@
   justify-content: center;
 }
 
-.sobre__midia img {
+/* Foto de ambiente (retrato 4:5), não mais um PNG recortado:
+   moldura arredondada e sombra suave, limitada em largura para
+   não ficar mais alta que a coluna de texto */
+.sobre__midia img.sobre__foto {
   width: 100%;
+  max-width: 460px;
+  aspect-ratio: 4 / 5;
   height: auto;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: var(--raio);
+  box-shadow: 0 18px 40px rgba(60,29,12,.18);
   position: relative;
   z-index: 1;
 }

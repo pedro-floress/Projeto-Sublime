@@ -83,16 +83,14 @@
   color: var(--texto);
 }
 
-.autor-info span {
-  font-size: 12px;
-  color: #9A7A5A;
-}
-
 .depoimentos__cta {
   display: flex;
   justify-content: center;
   margin-top: 40px;
 }
+
+/* No mobile o texto do botão quebra em duas linhas */
+.depoimentos__cta .botao { text-align: center; }
 
 /* ---------------- CONTATO ---------------- */
 .contato {

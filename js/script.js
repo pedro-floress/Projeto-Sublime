@@ -135,8 +135,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const form = document.getElementById('form-orcamento');
   const aviso = document.getElementById('form-aviso');
 
-  // TODO: trocar pelo número real de WhatsApp da Sublime
-  const WHATSAPP = '5547999999999';
+  const WHATSAPP = '5547989008998';
 
   if (form) {
     form.addEventListener('submit', function (e) {

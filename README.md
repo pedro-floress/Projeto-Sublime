@@ -75,14 +75,15 @@ igualar à versão que o cliente aprovou.
 
 ## Pendências
 
-- [ ] URL real do Instagram (hoje aponta para `instagram.com` genérico)
-- [ ] Número real de WhatsApp (hoje é o placeholder `5547999999999`, em dois lugares:
-      `index.html` e a constante `WHATSAPP` no `js/script.js`)
-- [ ] **Destino do formulário de orçamento.** Hoje ele valida os campos e abre o
-      WhatsApp com a mensagem montada — não grava nem envia e-mail para ninguém.
-      Decidir entre Formspree, EmailJS ou um back-end.
+- [x] URL real do Instagram: `instagram.com/sublimeambientes` (nov/2026)
+- [x] Número real de WhatsApp: `5547989008998`, no `index.html` e na constante
+      `WHATSAPP` do `js/script.js` (nov/2026)
+- [x] **Destino do formulário de orçamento:** mantido o envio via WhatsApp. O formulário
+      valida os campos e abre o WhatsApp com a mensagem montada; não grava nem envia e-mail.
 - [x] Confirmar com o cliente os números do hero (feito em out/2026: +1000 e 20 anos)
-- [ ] **Depoimentos são fictícios.** O cliente pediu avaliações reais do Google. Falta
-      receber o link do perfil e escolher as avaliações; trocar os 3 cards e o `href`
-      do botão "Ver mais avaliações no Google" (hoje aponta para google.com/maps genérico)
-- [ ] Confirmar que www.sublimeambientes.com.br está no ar (botão ao lado do Instagram)
+- [x] Depoimentos reais: 3 avaliações 5 estrelas do perfil no Google, e o botão
+      "Ver mais avaliações no Google" aponta para o perfil (nov/2026)
+- [x] Site sublimeambientes.com.br confirmado no ar (botão ao lado do Instagram)
+- [x] Fotos do hero, do Quem Somos e de Coleções agora são todas reais do cliente
+      (nov/2026). A de lavanderia veio da galeria do site dele
+      (sublimeambientes.com.br/lavanderias)
